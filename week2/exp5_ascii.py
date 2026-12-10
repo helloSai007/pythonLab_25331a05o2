@@ -1,0 +1,5 @@
+print("hello saiii(25331A05O2)")
+print("character to ascii code")
+ch=input("enter the required character: ")
+ascii=ord(ch)
+print(f"the ascii value of {ch} is {ascii}")
